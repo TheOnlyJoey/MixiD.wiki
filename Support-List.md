@@ -8,7 +8,7 @@ Please add your USB ID and test results in an issue!
 | iD4 MK II               | No ()        | None   |
 | iD14                    | Yes (0.1)    | 0x0002 |
 | iD14 MKII               | Yes (0.1)    | 0x0008 |
-| iD22                    | No  ()       | None   |
+| iD22                    | No  ()       | 0x0001 |
 | iD24                    | No  ()       | None   |
 | iD44                    | No  ()       | None   |
 | iD44 MK II              | No  ()       | None   |
